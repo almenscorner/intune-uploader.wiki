@@ -43,7 +43,9 @@ autopkg run -v Code.intune.recipe
 
 ## Tips
 ### App Icon
-To automatically get an icon for the app to use, the processor `AppIconExtractor` can be used like in the Visual Studio Code recipe in the recipe repo. To use this processor, the repo needs to be added and additional packages installed.
+By default, a simple icon getter is used called `IntuneAppIconGetter`. If more complex scenarios is needed, the processor `AppIconExtractor` can be used instead.
+
+The processor `AppIconExtractor` needs to be added and additional packages installed.
 ```bash
 autopkg repo-add haircut-recipes
 ```
