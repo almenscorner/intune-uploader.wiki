@@ -22,7 +22,7 @@ Once you have created the App Registration, you need to create a client secret, 
 ### Add AutoPkg repo
 Before you can use this processor, this repo needs to be added to AutoPkg
 ```bash
-autopkg repo-add https://github.com/almenscorner/recipes
+autopkg repo-add almenscorner/recipes
 ```
 ### Add AutoPkg configurations
 To use this processor, you need to add the following configurations to AutoPkg:
