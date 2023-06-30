@@ -2,7 +2,7 @@
 This processor uploads a script to Microsoft Intune using the Microsoft Graph API, it also assigns the script to group(s) if specified
 It also supports updating the script if it already exists in Intune.
 
-A template to create overrides from can be found [here]()
+A template to create overrides from can be found [here](https://github.com/almenscorner/recipes/blob/main/Scripts/Template.intune.recipe)
 
 ## Input variables
 - script_path
