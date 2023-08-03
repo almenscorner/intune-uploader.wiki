@@ -183,3 +183,12 @@ One reason you might want to use the `ignore_current_version` is if you want to 
     - description: The ID of the content version in Intune.
 - intune_app_changed
     - description: Returns True if the app was updated or created, False if not.
+
+
+## PKG recipes
+This table represents recipes that downloads a PKG file and for which type in Intune this recipe can be used, i.e. PGK (unmanaged) and LOB (managed).
+
+| recipe  | pkg    | lob  |
+|---------|--------|------|
+| [Firefox](https://github.com/almenscorner/recipes/blob/main/Mozilla/FirefoxSigned.intune.recipe) | :tada: | :tada: |
+| [Yubico Authenticator](https://github.com/almenscorner/recipes/blob/main/Yubico/yubioath-desktop.intune.recipe) | :tada: | :-1: |
