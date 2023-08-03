@@ -186,7 +186,7 @@ One reason you might want to use the `ignore_current_version` is if you want to 
 
 
 ## PKG recipes
-This table represents recipes that downloads a PKG file and for which type in Intune this recipe can be used, i.e. PGK (unmanaged) and LOB (managed).
+This table represents recipes that downloads a PKG file and for which type in Intune this recipe can be used, i.e. PKG (unmanaged) and LOB (managed).
 
 | recipe  | pkg    | lob  |
 |---------|--------|------|
