@@ -193,3 +193,5 @@ This table represents recipes that downloads a PKG file and for which type in In
 | [Adobe Reader](https://github.com/almenscorner/recipes/blob/main/Adobe/AdobeReader.intune.recipe) | :tada: | :-1: |
 | [Firefox](https://github.com/almenscorner/recipes/blob/main/Mozilla/FirefoxSigned.intune.recipe) | :tada: | :tada: |
 | [Yubico Authenticator](https://github.com/almenscorner/recipes/blob/main/Yubico/yubioath-desktop.intune.recipe) | :tada: | :-1: |
+| [Google Chrome](https://github.com/almenscorner/recipes/blob/main/Google/GoogleChromePkg.intune.recipe) | :tada: | :tada: |
+| [Zoom](https://github.com/almenscorner/recipes/blob/main/Zoom/Zoom.intune.recipe) | :tada: | :-1: |
