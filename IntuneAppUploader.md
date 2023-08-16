@@ -188,6 +188,8 @@ One reason you might want to use the `ignore_current_version` is if you want to 
 ## PKG recipes
 This table represents recipes that downloads a PKG file and for which type in Intune this recipe can be used, i.e. PKG (unmanaged) and LOB (managed).
 
+A :-1: doesn't necessarily mean the installation of the app will fail. The install can still work but Intune is unable to detect the app as installed. This behavior will mark the app with :-1: as it is not wanted to not be able to detect the install.
+
 | recipe  | pkg    | lob  |
 |---------|--------|------|
 | [Adobe Reader](https://github.com/almenscorner/recipes/blob/main/Adobe/AdobeReader.intune.recipe) | :tada: | :-1: |
