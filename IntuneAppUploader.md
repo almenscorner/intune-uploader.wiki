@@ -3,7 +3,8 @@ This processor uploads an app to Microsoft Intune using the Microsoft Graph API,
 
 Supported app types are:
 - DMG
-- PKG (experimental once released)
+- PKG
+- LOB
 
 ## Prerequisites
 ### Python Packages
