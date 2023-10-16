@@ -142,6 +142,14 @@ One reason you might want to use the `ignore_current_version` is if you want to 
     - required: False
     - description: Path to the icon of the app.
 
+- preinstall_script
+   - required: False
+   - The base64 encoded preinstall script for the app. Only applicable to unmanaged PKG apps.
+
+- postinstall_script
+   - required: False
+   - The base64 encoded postinstall script for the app. Only applicable to unmanaged PKG apps.
+
 - ignore_current_app: 
     - required: False
     - description: Whether to ignore the current app in Intune and create either way.
