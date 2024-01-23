@@ -138,6 +138,11 @@ One reason you might want to use the `ignore_current_version` is if you want to 
     - description: Whether to install the app as managed or not.
     - default: False
 
+- ignore_version_detection
+    - required: False
+    - description: Whether Intune will ignore the version in the detection of the installed application.
+    - default: False
+
 - icon
     - required: False
     - description: Path to the icon of the app.
