@@ -183,6 +183,18 @@ One reason you might want to use the `ignore_current_version` is if you want to 
                 <key>intent</key>
                 <string>Uninstall</string>
             </dict>
+            <dict>
+                <key>all_assignment</key>
+                <string>AllUsers</string>
+                <key>intent</key>
+                <string>Available</string>
+            </dict>
+            <dict>
+                <key>all_assignment</key>
+                <string>AllDevices</string>
+                <key>intent</key>
+                <string>Required</string>
+            </dict>
         </array>
         ```
 
