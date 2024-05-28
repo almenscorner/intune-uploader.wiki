@@ -218,8 +218,9 @@ A :-1: doesn't necessarily mean the installation of the app will fail. The insta
 
 | recipe  | pkg    | lob  |
 |---------|--------|------|
-| [Adobe Reader](https://github.com/almenscorner/recipes/blob/main/Adobe/AdobeReader.intune.recipe) | :tada: | :-1: |
-| [Firefox](https://github.com/almenscorner/recipes/blob/main/Mozilla/FirefoxSigned.intune.recipe) | :tada: | :tada: |
-| [Yubico Authenticator](https://github.com/almenscorner/recipes/blob/main/Yubico/yubioath-desktop.intune.recipe) | :tada: | :-1: |
-| [Google Chrome](https://github.com/almenscorner/recipes/blob/main/Google/GoogleChromePkg.intune.recipe) | :tada: | :tada: |
-| [Zoom](https://github.com/almenscorner/recipes/blob/main/Zoom/Zoom.intune.recipe) | :tada: | :-1: |
+| [Adobe Reader](https://github.com/autopkg/almenscorner-recipes/blob/main/Adobe/AdobeReader.intune.recipe) | :tada: | :-1: |
+| [Firefox](https://github.com/autopkg/almenscorner-recipes/blob/main/Mozilla/FirefoxSigned.intune.recipe) | :tada: | :tada: |
+| [Yubico Authenticator](https://github.com/autopkg/almenscorner-recipes/blob/main/Yubico/yubioath-desktop.intune.recipe) | :tada: | :-1: |
+| [Google Chrome](https://github.com/autopkg/almenscorner-recipes/blob/main/Google/GoogleChromePkg.intune.recipe) | :tada: | :tada: |
+| [Zoom](https://github.com/autopkg/almenscorner-recipes/blob/main/Zoom/Zoom.intune.recipe) | :tada: | :-1: |
+| [Support Companion](https://github.com/autopkg/almenscorner-recipes/blob/main/SupportCompanion/SupportCompanion.intune.recipe) | :tada: | :tada: |
