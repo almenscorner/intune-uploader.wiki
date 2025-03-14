@@ -198,6 +198,19 @@ One reason you might want to use the `ignore_current_version` is if you want to 
         </array>
         ```
 
+- scope_tags: 
+    - required: False
+    - description: The scope tags to assign to the app. Provide as a list of strings the ids of the scope tags.
+        ```xml
+        <key>scope_tags</key>
+        <array>
+            <string>1</string>
+            <string>2</string>
+            <string>3</string>
+        </array>
+        ```
+ 
+
 ## Output variables
 - name
     - description: The name of the app.
