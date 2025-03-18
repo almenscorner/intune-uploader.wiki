@@ -167,7 +167,7 @@ One reason you might want to use the `ignore_current_version` is if you want to 
 
 - assignment_info: 
     - required: False
-    - description: The assignment info of the app. Provided as an array of dicts containing keys "group_id" and "intent". See example below.
+    - description: The assignment info of the app. Provided as an array of dicts containing keys "group_id" and "intent". See example below. 
         ```xml
         <key>assignment_info</key>
         <array>
@@ -196,6 +196,11 @@ One reason you might want to use the `ignore_current_version` is if you want to 
                 <string>Required</string>
             </dict>
         </array>
+        ```
+     - To exclude a group from assignment, add the below to the specified group.
+        ```xml
+        <key>exclude</key>
+        <true/>
         ```
 
 - scope_tags: 
