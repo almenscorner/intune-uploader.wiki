@@ -6,3 +6,4 @@ Processors
 - [IntuneAppPromoter](https://github.com/almenscorner/intune-uploader/wiki/IntuneAppPromoter)
 - [IntuneTeamsNotifier](https://github.com/almenscorner/intune-uploader/wiki/IntuneTeamsNotifier)
 - [IntuneSlackNotifier](https://github.com/almenscorner/intune-uploader/wiki/IntuneSlackNotifier)
+- [IntuneVTAppDeleter](https://github.com/almenscorner/intune-uploader/wiki/IntuneVTAppDeleter)
