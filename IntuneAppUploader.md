@@ -27,11 +27,20 @@ autopkg repo-add almenscorner-recipes
 ```
 ### Add AutoPkg configurations
 To use this processor, you need to add the following configurations to AutoPkg:
+#### Using client id and secret auth
 ```bash
 defaults write com.github.autopkg CLIENT_ID "YOUR_CLIENT_ID"
 defaults write com.github.autopkg CLIENT_SECRET "YOUR_CLIENT_SECRET"
 defaults write com.github.autopkg TENANT_ID "example.onmicrosoft.com"
 ```
+#### Using certificate auth
+```bash
+defaults write com.github.autopkg CLIENT_ID "YOUR_CLIENT_ID"
+defaults write com.github.autopkg CLIENT_CERTIFICATE_PATH "PATH/TO/CERT"
+defaults write com.github.autopkg TENANT_CERTIFICATE_PASSWORD "IF ENCRYPTED"
+```
+additionally `msal` must be installed to autopkg python:
+`/usr/local/autopkg/python -m pip install msal`
 
 ## Usage
 ### Example
@@ -66,8 +75,16 @@ One reason you might want to use the `ignore_current_version` is if you want to 
     - description: The client ID to use for authenticating the request.
 
 - CLIENT_SECRET: 
-    - required: True
+    - required: False
     - description: The client secret to use for authenticating the request.
+
+- CLIENT_CERTIFICATE_PATH: 
+    - required: False
+    - description: Path to a PEM or PKCS#12 (.pfx/.p12) file containing both the private key and certificate. When set, certificate authentication is used and CLIENT_SECRET is ignored.
+
+- CLIENT_CERTIFICATE_PASSWORD: 
+    - required: False
+    - description: Password for the certificate file, if encrypted.
 
 - TENANT_ID: 
     - required: True
