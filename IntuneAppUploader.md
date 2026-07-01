@@ -29,15 +29,16 @@ autopkg repo-add almenscorner-recipes
 To use this processor, you need to add the following configurations to AutoPkg:
 #### Using client id and secret auth
 ```bash
+defaults write com.github.autopkg TENANT_ID "example.onmicrosoft.com"
 defaults write com.github.autopkg CLIENT_ID "YOUR_CLIENT_ID"
 defaults write com.github.autopkg CLIENT_SECRET "YOUR_CLIENT_SECRET"
-defaults write com.github.autopkg TENANT_ID "example.onmicrosoft.com"
 ```
 #### Using certificate auth
 ```bash
+defaults write com.github.autopkg TENANT_ID "example.onmicrosoft.com"
 defaults write com.github.autopkg CLIENT_ID "YOUR_CLIENT_ID"
 defaults write com.github.autopkg CLIENT_CERTIFICATE_PATH "PATH/TO/CERT"
-defaults write com.github.autopkg TENANT_CERTIFICATE_PASSWORD "IF ENCRYPTED"
+defaults write com.github.autopkg CLIENT_CERTIFICATE_PASSWORD "IF ENCRYPTED"
 ```
 additionally `msal` must be installed to autopkg python:
 `/usr/local/autopkg/python -m pip install msal`
@@ -70,6 +71,10 @@ One reason you might want to use the `ignore_current_app` is if you want to uplo
 One reason you might want to use the `ignore_current_version` is if you want to upload the same version of an already existing app to Intune. This allows you to update the current binary for the app.
 
 ## Input variables
+- TENANT_ID: 
+    - required: True
+    - description: The tenant ID to use for authenticating the request.
+
 - CLIENT_ID: 
     - required: True
     - description: The client ID to use for authenticating the request.
@@ -85,10 +90,6 @@ One reason you might want to use the `ignore_current_version` is if you want to 
 - CLIENT_CERTIFICATE_PASSWORD: 
     - required: False
     - description: Password for the certificate file, if encrypted.
-
-- TENANT_ID: 
-    - required: True
-    - description: The tenant ID to use for authenticating the request.
 
 - app_file: 
     - required: True
