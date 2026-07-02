@@ -232,7 +232,25 @@ One reason you might want to use the `ignore_current_version` is if you want to 
             <string>3</string>
         </array>
         ```
- 
+- sync_assignments:
+    - required: False
+    - description: When True, syncs assignments to exactly match assignment_info even when the app version is already current. Performs a full idempotent replace rather than additive-only.
+    - default: False
+
+- sync_assignments_diff:
+    - required: False
+    - description: When True, reads current assignments before syncing and logs what was added or removed. Also skips the POST when assignments are already in sync. Requires an extra API call per run.
+    - default: False
+
+- sync_metadata:
+    - required: False
+    - description: When True, syncs description, displayName, and owner to match recipe inputs even when the app version is already current.
+    - default: False
+
+- publishing_state_timeout:
+    - required: False
+    - description: Seconds to wait for the app's publishingState to become 'published' before assigning.
+    - default: 60 
 
 ## Output variables
 - name
